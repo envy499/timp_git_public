@@ -5,6 +5,9 @@ function checkPassword(pwd) {
     if (!/[0-9]/.test(pwd)) {
         return 'Слабый: нет цифр';
     }
+    if (!/[^a-zA-Z0-9]/.test(pwd)) {
+        return 'Слабый: нет спецсимволов';
+    }
     return 'Допустимый';
 }
 
